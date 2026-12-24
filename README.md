@@ -1,6 +1,8 @@
 # Aurel Vale — an open-world errand
 
 [![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/xiaoenzhuang5-spec/makefun-open-world-game/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/xiaoenzhuang5-spec/makefun-open-world-game/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 One vale, three towns, eight landmarks — and a buggy with your name on it.
 
